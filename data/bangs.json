@@ -3133,14 +3133,6 @@
     "sc": "Sysadmin"
   },
   {
-    "s": "All Experts",
-    "d": "www.allexperts.com",
-    "t": "allexperts",
-    "u": "https://www.allexperts.com/web?q={{{s}}}",
-    "c": "Online Services",
-    "sc": "Search"
-  },
-  {
     "s": "Alliance Champions Training Center",
     "d": "alliancechampions.com",
     "t": "alliance",
@@ -9579,14 +9571,6 @@
     "sc": "Search (DDG)"
   },
   {
-    "s": "BlogTalkRadio",
-    "d": "blogtalkradio.com",
-    "t": "blogtalkradio",
-    "u": "https://blogtalkradio.com/search/{{{s}}}",
-    "c": "Entertainment",
-    "sc": "Audio"
-  },
-  {
     "s": "Blood on the Clocktower Wiki",
     "d": "wiki.bloodontheclocktower.com",
     "t": "botc",
@@ -9660,14 +9644,6 @@
     "u": "https://www.blu-ray.com/search/?quicksearch=1&quicksearch_country=all&quicksearch_keyword={{{s}}}&section=bluraymovies",
     "c": "Entertainment",
     "sc": "Movies"
-  },
-  {
-    "s": "Blox.pl",
-    "d": "www.blox.pl",
-    "t": "blx",
-    "u": "https://www.blox.pl/html?page=blogPublicSearch&container_search={{{s}}}",
-    "c": "Online Services",
-    "sc": "Search (non-US)"
   },
   {
     "s": "BrickMerge",
@@ -14479,14 +14455,6 @@
     "u": "https://nightwear.clovia.com/search/?q={{{s}}}",
     "c": "Shopping",
     "sc": "Online"
-  },
-  {
-    "s": "Clear Linux* Project",
-    "d": "clearlinux.org",
-    "t": "clr",
-    "u": "https://clearlinux.org/search?search={{{s}}}",
-    "c": "Tech",
-    "sc": "Sysadmin"
   },
   {
     "s": "東京都の図書館横断検索 | カーリル",
@@ -30638,14 +30606,6 @@
     "sc": "Games (general)"
   },
   {
-    "s": "GameRankings.com",
-    "d": "www.gamerankings.com",
-    "t": "gamerankings",
-    "u": "https://www.gamerankings.com/browse.html?search={{{s}}}",
-    "c": "Entertainment",
-    "sc": "Games (general)"
-  },
-  {
     "s": "GAMERGEN",
     "d": "www.gamergen.com",
     "t": "gamergen",
@@ -32219,14 +32179,6 @@
     "u": "https://www.google.com/search?q={{{s}}}"
   },
   {
-    "s": "Goo Jisho",
-    "d": "dictionary.goo.ne.jp",
-    "t": "gooj",
-    "u": "https://dictionary.goo.ne.jp/srch/all/{{{s}}}/m0u/",
-    "c": "Research",
-    "sc": "Reference (words intl)"
-  },
-  {
     "s": "Google GR",
     "d": "www.google.gr",
     "t": "ggr",
@@ -33662,28 +33614,12 @@
     "sc": "Domains"
   },
   {
-    "s": "goo 辞書 英和/和英 (en)",
-    "d": "dictionary.goo.ne.jp",
-    "t": "gode",
-    "u": "https://dictionary.goo.ne.jp/word/en/{{{s}}}/",
-    "c": "Online Services",
-    "sc": "Search (non-US)"
-  },
-  {
     "s": "Guts of Darkness",
     "d": "www.gutsofdarkness.com",
     "t": "god",
     "u": "https://www.gutsofdarkness.com/god/recherche.php?r1={{{s}}}",
     "c": "Entertainment",
     "sc": "Audio"
-  },
-  {
-    "s": "goo 辞書 英和/和英",
-    "d": "dictionary.goo.ne.jp",
-    "t": "godj",
-    "u": "https://dictionary.goo.ne.jp/srch/jn/{{{s}}}/m1u/",
-    "c": "Online Services",
-    "sc": "Search (non-US)"
   },
   {
     "s": "GoDoc",
@@ -33711,14 +33647,6 @@
     "u": "https://godotengine.org/qa/search?q={{{s}}}",
     "c": "Tech",
     "sc": "Libraries/Frameworks"
-  },
-  {
-    "s": "goo 辞書 類語",
-    "d": "dictionary.goo.ne.jp",
-    "t": "gods",
-    "u": "https://dictionary.goo.ne.jp/thsrs/3913/meaning/m1u/{{{s}}}/",
-    "c": "Online Services",
-    "sc": "Search (non-US)"
   },
   {
     "s": "Godville Wiki",
@@ -34042,21 +33970,15 @@
     "sc": "Google"
   },
   {
-    "s": "goo検索",
-    "d": "search.goo.ne.jp",
-    "ad": "goo.ne.jp",
-    "t": "goo",
-    "u": "https://search.goo.ne.jp/web.jsp?MT={{{s}}}&IE=UTF-8&OE=UTF-8",
+    "s": "dメニュー検索",
+    "d": "service.smt.docomo.ne.jp",
+    "t": "dmenu",
+    "ts": [
+      "goo"
+    ],
+    "u": "https://service.smt.docomo.ne.jp/portal/search/web/result.html?q={{{s}}}",
     "c": "Online Services",
     "sc": "Search (non-US)"
-  },
-  {
-    "s": "Goo国語辞典検索",
-    "d": "dictionary.goo.ne.jp",
-    "t": "gookokugo",
-    "u": "https://dictionary.goo.ne.jp/srch/jn/{{{s}}}/m0u/",
-    "c": "Online Services",
-    "sc": "Tools"
   },
   {
     "s": "The Goood Shop",
@@ -47944,13 +47866,14 @@
     "sc": "Video"
   },
   {
-    "s": "LiveLeak",
-    "d": "www.liveleak.com",
-    "t": "liveleak",
+    "s": "ItemFix",
+    "d": "www.itemfix.com",
+    "t": "itemfix",
     "ts": [
+      "liveleak",
       "ll"
     ],
-    "u": "https://www.liveleak.com/browse?q={{{s}}}",
+    "u": "https://www.itemfix.com/list?q={{{s}}}",
     "c": "Multimedia",
     "sc": "Video"
   },
@@ -49287,28 +49210,6 @@
     "u": "https://wiki.mabinogiworld.com/index.php?search={{{s}}}",
     "c": "Entertainment",
     "sc": "Games (specific)"
-  },
-  {
-    "s": "Macmillan Dictionary (British)",
-    "d": "www.macmillandictionary.com",
-    "t": "macbrit",
-    "ts": [
-      "mm"
-    ],
-    "u": "https://www.macmillandictionary.com/dictionary/british/{{{s}}}",
-    "c": "Online Services",
-    "sc": "Tools"
-  },
-  {
-    "s": "Macmillan Dictionary",
-    "d": "www.macmillandictionary.com",
-    "t": "macdic",
-    "ts": [
-      "macmillan"
-    ],
-    "u": "https://www.macmillandictionary.com/dictionary/american/{{{s}}}",
-    "c": "Research",
-    "sc": "Reference (words)"
   },
   {
     "s": "Macewan Library",
@@ -50785,7 +50686,8 @@
     "d": "www.metacritic.com",
     "t": "mc",
     "ts": [
-      "metacritic"
+      "metacritic",
+      "gamerankings"
     ],
     "u": "https://www.metacritic.com/search/{{{s}}}/",
     "c": "Online Services",
@@ -63223,28 +63125,12 @@
     "sc": "Social news/links"
   },
   {
-    "s": "Pocket Explore",
-    "d": "www.getpocket.com",
-    "t": "pocketexplore",
-    "u": "https://www.getpocket.com/explore/{{{s}}}",
-    "c": "News",
-    "sc": "Aggregators"
-  },
-  {
     "s": "Pocket Gamer",
     "d": "www.pocketgamer.co.uk",
     "t": "pocketgamer",
     "u": "https://www.pocketgamer.co.uk/latest.asp?srch={{{s}}}",
     "c": "Entertainment",
     "sc": "Games (general)"
-  },
-  {
-    "s": "Pocket",
-    "d": "app.getpocket.com",
-    "t": "pocket",
-    "u": "https://app.getpocket.com/search/{{{s}}}",
-    "c": "Online Services",
-    "sc": "Tools"
   },
   {
     "s": "Pocket Tactics",
@@ -81252,13 +81138,14 @@
     "sc": "Sysadmin (Ubuntu)"
   },
   {
-    "s": "Ubuntu Forums",
-    "d": "ubuntuforums.org",
-    "t": "ubuntuforums",
+    "s": "Ubuntu Discourse",
+    "d": "discourse.ubuntu.com",
+    "t": "ubuntudiscourse",
     "ts": [
+      "ubuntuforums",
       "ubuntuf"
     ],
-    "u": "https://ubuntuforums.org/search.php?do=process&query={{{s}}}",
+    "u": "https://discourse.ubuntu.com/search?q={{{s}}}",
     "c": "Tech",
     "sc": "Sysadmin (Ubuntu)"
   },
