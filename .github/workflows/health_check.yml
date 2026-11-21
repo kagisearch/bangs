@@ -24,3 +24,11 @@ jobs:
       - name: Run health check
         run: |
           bundle exec ruby scripts/health_check.rb
+
+      - name: Upload health check results
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: bang-health-check-results
+          path: health_check_results.json
+          if-no-files-found: warn

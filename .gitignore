@@ -1,4 +1,5 @@
 .DS_Store
 /vendor
 /release_notes.md
+/health_check_results.json
 *~
