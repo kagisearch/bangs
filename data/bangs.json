@@ -995,9 +995,9 @@
   },
   {
     "s": "AAA",
-    "d": "careers-calstate.aaa.com",
+    "d": "careers.mwg.aaa.com",
     "t": "aaa",
-    "u": "https://careers-calstate.aaa.com/search-results?keywords={{{s}}}",
+    "u": "https://careers.mwg.aaa.com/jobs?keyword={{{s}}}",
     "c": "Online Services",
     "sc": "Jobs"
   },
@@ -17665,9 +17665,9 @@
   },
   {
     "s": "Daria Wiki",
-    "d": "www.dariawiki.org",
+    "d": "dariawiki.miraheze.org",
     "t": "daria",
-    "u": "https://www.dariawiki.org/wiki/index.php?search={{{s}}}&title=Special:Search&go=Go",
+    "u": "https://dariawiki.miraheze.org/w/index.php?search={{{s}}}&title=Special:Search&go=Go",
     "c": "Entertainment",
     "sc": "TV"
   },
@@ -24119,9 +24119,9 @@
   },
   {
     "s": "Elix Dictionnaire LSF",
-    "d": "www.elix-lsf.fr",
+    "d": "dico.elix-lsf.fr",
     "t": "elix",
-    "u": "https://www.elix-lsf.fr/spip.php?page=recherche_definitions&recherche={{{s}}}&lang=fr",
+    "u": "https://dico.elix-lsf.fr/dictionnaire/{{{s}}}",
     "c": "Multimedia",
     "sc": "Docs"
   },
@@ -24688,9 +24688,9 @@
   },
   {
     "s": "Energy Star",
-    "d": "essearch.energystar.gov",
+    "d": "search.energystar.gov",
     "t": "energystar",
-    "u": "https://essearch.energystar.gov/search?query={{{s}}}&affiliate=www.energystar.gov",
+    "u": "https://search.energystar.gov/search?query={{{s}}}&affiliate=www.energystar.gov",
     "c": "Research",
     "sc": "Government"
   },
@@ -44088,10 +44088,10 @@
     "sc": "Blogs"
   },
   {
-    "s": "e-keelenõu",
-    "d": "kn.eki.ee",
+    "s": "Sõnaveeb (EKI)",
+    "d": "sonaveeb.ee",
     "t": "keel",
-    "u": "https://kn.eki.ee/?Q={{{s}}}",
+    "u": "https://sonaveeb.ee/search/unif/dlall/dsall/{{{s}}}",
     "c": "Research",
     "sc": "Reference (words intl)"
   },
@@ -49060,10 +49060,10 @@
   },
   {
     "s": "Lycos",
-    "d": "search.lycos.com",
+    "d": "www.lycos.com",
     "ad": "lycos.com",
     "t": "lycos",
-    "u": "https://search.lycos.com/web?q={{{s}}}",
+    "u": "https://www.lycos.com/search?kw={{{s}}}",
     "c": "Online Services",
     "sc": "Search"
   },
@@ -50915,9 +50915,9 @@
   },
   {
     "s": "Minecraft wiki poland",
-    "d": "minecraft-pl.gamepedia.com",
+    "d": "minewiki.pl",
     "t": "mc-pl",
-    "u": "https://minecraft-pl.gamepedia.com/index.php?search={{{s}}}&title=Specjalna:Szukaj&go=Przejdź",
+    "u": "https://minewiki.pl/index.php?search={{{s}}}&title=Specjalna:Szukaj&go=Przejdź",
     "c": "Entertainment",
     "sc": "Games (Minecraft)"
   },
@@ -52959,9 +52959,9 @@
   },
   {
     "s": "Moby Thesaurus",
-    "d": "www.moby-thesaurus.org",
+    "d": "moby-thesaurus.org",
     "t": "mobythes",
-    "u": "https://www.moby-thesaurus.org/search?q={{{s}}}",
+    "u": "https://moby-thesaurus.org/search?q={{{s}}}",
     "c": "Research",
     "sc": "Reference (words)"
   },
@@ -54993,9 +54993,9 @@
   },
   {
     "s": "NASA",
-    "d": "nasasearch.nasa.gov",
+    "d": "www.nasa.gov",
     "t": "nasa",
-    "u": "https://nasasearch.nasa.gov/search?query={{{s}}}&affiliate=nasa&utf8=%E2%9C%93",
+    "u": "https://www.nasa.gov/?search={{{s}}}",
     "c": "Research",
     "sc": "Government"
   },
@@ -58193,13 +58193,13 @@
     "sc": "Games (general)"
   },
   {
-    "s": "Oil and Gas Job Search",
-    "d": "www.oilandgasjobsearch.com",
+    "s": "Energy JobSearch",
+    "d": "energyjobsearch.com",
     "t": "ogjs",
     "ts": [
       "oilandgas"
     ],
-    "u": "https://www.oilandgasjobsearch.com/Oil-and-Gas-Jobs/Search/{{{s}}}",
+    "u": "https://energyjobsearch.com/jobs?title={{{s}}}",
     "c": "Online Services",
     "sc": "Jobs"
   },
@@ -59795,9 +59795,9 @@
   },
   {
     "s": "OStadium",
-    "d": "ostadium.com",
+    "d": "www.ostadium.com",
     "t": "ostadium",
-    "u": "https://ostadium.com/search?q={{{s}}}",
+    "u": "https://www.ostadium.com/search?q={{{s}}}",
     "c": "Entertainment",
     "sc": "Sports"
   },
@@ -60378,13 +60378,13 @@
     "sc": "Languages (javascript)"
   },
   {
-    "s": "Perl 6 Modules Directory",
-    "d": "modules.perl6.org",
+    "s": "Raku Land",
+    "d": "raku.land",
     "t": "p6mod",
     "ts": [
       "perlmod6"
     ],
-    "u": "https://modules.perl6.org/search/?q={{{s}}}",
+    "u": "https://raku.land/?q={{{s}}}",
     "c": "Tech",
     "sc": "Language (perl)"
   },
@@ -60514,9 +60514,9 @@
   },
   {
     "s": "Palatine Public Library",
-    "d": "encore.palatinelibrary.org",
+    "d": "palatinelibrary.bibliocommons.com",
     "t": "palatinelibrary",
-    "u": "https://encore.palatinelibrary.org/iii/encore/search?target={{{s}}}",
+    "u": "https://palatinelibrary.bibliocommons.com/v2/search?query={{{s}}}&searchType=smart&searchScope=CCS_PALATINE",
     "c": "Research",
     "sc": "Local"
   },
@@ -72938,10 +72938,10 @@
     "sc": "Misc"
   },
   {
-    "s": "Smulweb",
-    "d": "www.smulweb.nl",
+    "s": "Jumbo Recepten (Smulweb)",
+    "d": "www.jumbo.com",
     "t": "smulweb",
-    "u": "https://www.smulweb.nl/recepten/{{{s}}}",
+    "u": "https://www.jumbo.com/recepten/zoeken?searchTerms={{{s}}}",
     "c": "Research",
     "sc": "Food"
   },
@@ -74504,10 +74504,10 @@
     "sc": "Reference (words)"
   },
   {
-    "s": "Bos.zrs-sazu.si",
-    "d": "bos.zrc-sazu.si",
+    "s": "Fran (SSKJ)",
+    "d": "fran.si",
     "t": "sskj",
-    "u": "https://bos.zrc-sazu.si/cgi/a03.exe?name=sskj_testa&expression={{{s}}}&hs=1",
+    "u": "https://fran.si/iskanje?FilteredDictionaryIds=130&Query={{{s}}}",
     "c": "Online Services",
     "sc": "Tools"
   },
@@ -75471,10 +75471,10 @@
     "sc": "Downloads (add-ons)"
   },
   {
-    "s": "Submarino",
-    "d": "www.submarino.com.br",
+    "s": "Americanas (Submarino)",
+    "d": "www.americanas.com.br",
     "t": "submarino",
-    "u": "https://www.submarino.com.br/busca?conteudo={{{s}}}",
+    "u": "https://www.americanas.com.br/s?q={{{s}}}",
     "c": "Shopping",
     "sc": "Online"
   },
@@ -79929,9 +79929,9 @@
   },
   {
     "s": "Trome",
-    "d": "trome.pe",
+    "d": "trome.com",
     "t": "trome",
-    "u": "https://trome.pe/buscar/?query={{{s}}}",
+    "u": "https://trome.com/buscar/{{{s}}}/todas/descendiente/",
     "c": "News",
     "sc": "Newspaper"
   },
@@ -85339,7 +85339,8 @@
     "d": "www.wikidex.net",
     "t": "wkdx",
     "ts": [
-      "wdx"
+      "wdx",
+      "wdex"
     ],
     "u": "https://www.wikidex.net/index.php?title=Especial:Buscar&search={{{s}}}",
     "c": "Entertainment",
@@ -85853,9 +85854,9 @@
   },
   {
     "s": "Warframe Wiki (DE)",
-    "d": "de.warframe.wikia.com",
+    "d": "de.wiki.warframe.com",
     "t": "wfde",
-    "u": "https://de.warframe.wikia.com/wiki/Spezial:Suche?search={{{s}}}",
+    "u": "https://de.wiki.warframe.com/w/Spezial:Suche?search={{{s}}}",
     "c": "Entertainment",
     "sc": "Games (specific)"
   },
@@ -87807,10 +87808,10 @@
     "sc": "Games (WOW)"
   },
   {
-    "s": "Wowpedia",
-    "d": "www.wowpedia.org",
+    "s": "Warcraft Wiki",
+    "d": "warcraft.wiki.gg",
     "t": "wowpedia",
-    "u": "https://www.wowpedia.org/index.php?title=Special:Search&search={{{s}}}",
+    "u": "https://warcraft.wiki.gg/wiki/Special:Search?search={{{s}}}",
     "c": "Entertainment",
     "sc": "Games (WOW)"
   },
@@ -92974,14 +92975,6 @@
     "u": "https://pt.wikipedia.org/wiki/{{{s}}}",
     "c": "Research",
     "sc": "Learning"
-  },
-  {
-    "s": "Pokemon Wiki",
-    "d": "es.pokemon.wikia.com",
-    "t": "wdex",
-    "u": "https://es.pokemon.wikia.com/wiki/Especial:Buscar?query={{{s}}}",
-    "c": "Entertainment",
-    "sc": "Games (Pokemon)"
   },
   {
     "s": "Wikipedia Euskaraz (in Basque)",
