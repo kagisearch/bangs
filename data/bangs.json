@@ -37560,6 +37560,17 @@
     "sc": "General"
   },
   {
+    "s": "Hebban",
+    "d": "www.hebban.nl",
+    "t": "hebban",
+    "ts": [
+      "hbn"
+    ],
+    "u": "https://www.hebban.nl/zoeken?q={{{s}}}",
+    "c": "Multimedia",
+    "sc": "Books"
+  },
+  {
     "s": "HEB Grocery Company",
     "d": "www.heb.com",
     "t": "heb",
