@@ -1,7 +1,7 @@
 require "json"
 require "net/http"
-require "uri"
 require "whirly"
+require_relative "health_check_url"
 
 bangs_json = JSON.parse(File.read("data/bangs.json"))
 kagi_bangs_json = JSON.parse(File.read("data/kagi_bangs.json"))
@@ -12,15 +12,11 @@ mutex = Mutex.new
 def check_url(bang, errored, mutex)
   return if bang["u"].start_with?("/")
 
-  bang_url = bang["u"].gsub("{{{s}}}", "example").strip
-  url = URI.parse(bang_url)
-
-  Net::HTTP.get_response(url)
+  Net::HTTP.get_response(BangHealthCheck.url_for(bang["u"]))
 rescue Net::ReadTimeout
   # Do nothing
 rescue => e
   mutex.synchronize { errored << [bang, e] }
-  # puts "#{bang_url} is offline (#{bang["s"]}). Error: \n  #{e}"
 end
 
 Whirly.configure spinner: "dots"
