@@ -22264,14 +22264,6 @@
     "sc": "Reference"
   },
   {
-    "s": "DebTags",
-    "d": "debtags.debian.net",
-    "t": "dtag",
-    "u": "https://debtags.debian.net/search/?q={{{s}}}",
-    "c": "Tech",
-    "sc": "Sysadmin (debian)"
-  },
-  {
     "s": "DansTonChat",
     "d": "danstonchat.com",
     "t": "dtc",
@@ -26166,14 +26158,6 @@
     "u": "https://eve-search.com/search/{{{s}}}",
     "c": "Entertainment",
     "sc": "Games (specific)"
-  },
-  {
-    "s": "EVESTA KASHI KENSAKU",
-    "d": "www.evesta.jp",
-    "t": "evesta",
-    "u": "https://www.evesta.jp/lyric/search2.php?ct=1&go=検索&a=&ca=0&l=&cl=0&k=&t={{{s}}}",
-    "c": "Multimedia",
-    "sc": "Music (Lyrics)"
   },
   {
     "s": "EVE University Wiki",
@@ -30761,14 +30745,6 @@
     "u": "https://play.google.com/store/search?q={{{s}}}",
     "c": "Online Services",
     "sc": "Google"
-  },
-  {
-    "s": "Garbarino",
-    "d": "www.garbarino.com",
-    "t": "garbarino",
-    "u": "https://www.garbarino.com/productos?q={{{s}}}",
-    "c": "Shopping",
-    "sc": "Online"
   },
   {
     "s": "Gardeners' World",
@@ -43325,14 +43301,6 @@
     "sc": "Languages (javascript)"
   },
   {
-    "s": "Slashdot Japan",
-    "d": "slashdot.jp",
-    "t": "/.j",
-    "u": "https://slashdot.jp/index2.pl?fhfilter={{{s}}}",
-    "c": "Entertainment",
-    "sc": "Forum"
-  },
-  {
     "s": "Mozilla Developer Network (JS)",
     "d": "developer.mozilla.org",
     "t": "js",
@@ -43471,14 +43439,6 @@
     "u": "https://www.juniper.net/search/gsa/?keyword={{{s}}}",
     "c": "Tech",
     "sc": "Sysadmin (network)"
-  },
-  {
-    "s": "Juno Download",
-    "d": "www.junodownload.com",
-    "t": "junodl",
-    "u": "https://www.junodownload.com/search/?q[all][0]={{{s}}}",
-    "c": "Multimedia",
-    "sc": "Music"
   },
   {
     "s": "juno.co.uk",
@@ -49573,14 +49533,6 @@
     "sc": "Blogs"
   },
   {
-    "s": "MakeupAlley",
-    "d": "www.makeupalley.com",
-    "t": "makeupalley",
-    "u": "https://www.makeupalley.com/search.asp?q={{{s}}}&x=0&y=0",
-    "c": "Research",
-    "sc": "Topical"
-  },
-  {
     "s": "MakeUseOf",
     "d": "www.makeuseof.com",
     "t": "makeuseof",
@@ -49729,14 +49681,6 @@
     "u": "https://mangadex.org/search?q={{{s}}}",
     "c": "Entertainment",
     "sc": "Comics"
-  },
-  {
-    "s": "Mangahigh",
-    "d": "www.mangahigh.com",
-    "t": "mangahigh",
-    "u": "https://www.mangahigh.com/browse/?q={{{s}}}",
-    "c": "Research",
-    "sc": "Academic (math/cs)"
   },
   {
     "s": "mangarock",
@@ -54114,14 +54058,6 @@
     "u": "https://wiki.minetest.net/index.php?search={{{s}}}",
     "c": "Entertainment",
     "sc": "Games (Minecraft)"
-  },
-  {
-    "s": "Makeup Alley",
-    "d": "makeupalley.com",
-    "t": "mua",
-    "u": "https://makeupalley.com/search.asp?q={{{s}}}",
-    "c": "Entertainment",
-    "sc": "Blogs (intl)"
   },
   {
     "s": "Mubi",
@@ -65655,14 +65591,6 @@
     "sc": "Languages (lisp)"
   },
   {
-    "s": "Quirky",
-    "d": "www.quirky.com",
-    "t": "quirky",
-    "u": "https://www.quirky.com/search?query={{{s}}}",
-    "c": "Tech",
-    "sc": "Design"
-  },
-  {
     "s": "Quizlet",
     "d": "quizlet.com",
     "t": "quizlet",
@@ -73318,14 +73246,6 @@
     "sc": "Games (general)"
   },
   {
-    "s": "Soft32",
-    "d": "www.soft32.com",
-    "t": "soft32",
-    "u": "https://www.soft32.com/search/?k={{{s}}}&submit=",
-    "c": "Shopping",
-    "sc": "Tech"
-  },
-  {
     "s": "Softpedia",
     "d": "www.softpedia.com",
     "t": "softpedia",
@@ -80667,14 +80587,6 @@
     "sc": "TV"
   },
   {
-    "s": "TVShow Time",
-    "d": "www.tvshowtime.com",
-    "t": "tvst",
-    "u": "https://www.tvshowtime.com/en/search?q={{{s}}}",
-    "c": "Entertainment",
-    "sc": "TV"
-  },
-  {
     "s": "Wirecutter (A New York Times Company)",
     "d": "thewirecutter.com",
     "t": "twc",
@@ -81486,14 +81398,6 @@
     "u": "https://www.uhasselt.be/google-search?q={{{s}}}",
     "c": "Research",
     "sc": "Academic"
-  },
-  {
-    "s": "Uiba",
-    "d": "uiba.co",
-    "t": "uiba",
-    "u": "https://uiba.co/?s={{{s}}}",
-    "c": "Online Services",
-    "sc": "Jobs"
   },
   {
     "s": "Ultralingua",
