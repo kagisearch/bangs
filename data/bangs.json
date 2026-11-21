@@ -41694,6 +41694,14 @@
     "sc": "Books"
   },
   {
+    "s": "ISBN.nl",
+    "d": "metadata.isbn.nl",
+    "t": "isbnnl",
+    "u": "https://metadata.isbn.nl/search.html?search={{{s}}}",
+    "c": "Multimedia",
+    "sc": "Books"
+  },
+  {
     "s": "isbn.nu",
     "d": "isbn.nu",
     "t": "isbnnu",
