@@ -118,11 +118,12 @@ RSpec.describe BangHealthCheck do
         when "/missing" then response(Net::HTTPNotFound, "404")
         when "/redirect" then response(Net::HTTPFound, "302", "ftp://example.com/file")
         when "/timeout" then raise Net::ReadTimeout
+        when "/bad-gzip" then raise Zlib::DataError, "incorrect header check"
         end
       end
-      entries = %w[restricted missing redirect timeout].map { |path| bang.merge("u" => "https://example.com/#{path}") }
+      entries = %w[restricted missing redirect timeout bad-gzip].map { |path| bang.merge("u" => "https://example.com/#{path}") }
       expect(run_check(entries)).to eq(0)
-      expect(statuses).to eq(%w[access_restricted http_error redirect_error timeout])
+      expect(statuses).to eq(%w[access_restricted http_error redirect_error timeout connection_error])
       expect(File.read("summary.md")).to include("- http_error: 1")
     end
 

@@ -1,5 +1,6 @@
 require "json"
 require "net/http"
+require "zlib"
 require_relative "health_check_url"
 require "whirly"
 
@@ -60,7 +61,8 @@ module BangHealthCheck
     result.merge(status: "tls_error", detail: e.message)
   rescue Timeout::Error => e
     result.merge(status: "timeout", detail: e.message)
-  rescue SystemCallError, IOError, Net::HTTPBadResponse, Net::HTTPHeaderSyntaxError => e
+  rescue SystemCallError, IOError, Net::HTTPBadResponse, Net::HTTPHeaderSyntaxError,
+      Zlib::DataError, Zlib::BufError => e
     result.merge(status: "connection_error", detail: "#{e.class}: #{e.message}")
   rescue StandardError => e
     result.merge(status: "checker_error", detail: "#{e.class}: #{e.message}")
