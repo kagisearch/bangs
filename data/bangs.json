@@ -44053,7 +44053,12 @@
     "t": "keel",
     "u": "https://sonaveeb.ee/search/unif/dlall/dsall/{{{s}}}",
     "c": "Research",
-    "sc": "Reference (words intl)"
+    "sc": "Reference (words intl)",
+    "fmt": [
+      "open_base_path",
+      "open_snap_domain",
+      "url_encode_placeholder"
+    ]
   },
   {
     "s": "Keepa",
