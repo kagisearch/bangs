@@ -17592,7 +17592,7 @@
     "ts": [
       "dbr"
     ],
-    "u": "https://danbooru.donmai.us/posts?tags={{{s}}}+rating:safe",
+    "u": "https://danbooru.donmai.us/posts?tags={{{s}}}+is:sfw",
     "c": "Multimedia",
     "sc": "Images"
   },
