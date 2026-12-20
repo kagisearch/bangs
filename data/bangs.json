@@ -46107,7 +46107,7 @@
     "ts": [
       "lii"
     ],
-    "u": "https://www.law.cornell.edu/search/site/{{{s}}}",
+    "u": "https://www.law.cornell.edu/search/searchResultsForm.html?query={{{s}}}",
     "c": "Research",
     "sc": "Law"
   },
