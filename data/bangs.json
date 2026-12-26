@@ -37421,15 +37421,6 @@
     "sc": "Blogs (intl)"
   },
   {
-    "s": "All Datasheet Catalog",
-    "d": "search.datasheetcatalog.net",
-    "ad": "datasheetcatalog.net",
-    "t": "hds",
-    "u": "https://search.datasheetcatalog.net/key/{{{s}}}",
-    "c": "Shopping",
-    "sc": "Tech"
-  },
-  {
     "s": "HDtracks.com",
     "d": "www.hdtracks.com",
     "t": "hdt",
