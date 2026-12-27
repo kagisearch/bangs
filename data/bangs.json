@@ -10972,6 +10972,17 @@
     "sc": "Cryptocurrency"
   },
   {
+    "s": "Nanexplorer",
+    "d": "nanexplorer.com",
+    "t": "xno",
+    "ts": [
+      "nanexplorer"
+    ],
+    "u": "https://nanexplorer.com/nano/account/{{{s}}}",
+    "c": "Tech",
+    "sc": "Cryptocurrency"
+  },
+  {
     "s": "Blockchain.com",
     "d": "www.blockchain.com",
     "t": "btc",
