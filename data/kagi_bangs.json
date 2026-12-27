@@ -3157,20 +3157,39 @@
     ]
   },
   {
-    "s": "Kagi Assistant",
+    "s": "Kagi Assistant - Default Profile",
     "d": "assistant.kagi.com",
     "t": "ai",
     "ts": [
-      "as",
-      "assistant",
-      "answer",
-      "discuss",
       "expert",
       "llm",
-      "custom",
-      "asst"
+      "custom"
     ],
     "u": "https://assistant.kagi.com?q={{{s}}}",
+    "fmt": [
+      "url_encode_placeholder",
+      "url_encode_space_to_plus"
+    ]
+  },
+  {
+    "s": "Kagi Assistant",
+    "d": "assistant.kagi.com",
+    "t": "assistant",
+    "ts": [
+      "as",
+      "asst",
+      "answer",
+      "discuss",
+      "ki_research",
+      "research",
+      "kir",
+      "ki-research",
+      "ki_deep_research",
+      "deep",
+      "beta",
+      "deep-research"
+    ],
+    "u": "https://assistant.kagi.com?profile=ki_chat&q={{{s}}}",
     "fmt": [
       "url_encode_placeholder",
       "url_encode_space_to_plus"
@@ -3217,46 +3236,6 @@
       "kiq"
     ],
     "u": "https://assistant.kagi.com?profile=ki_quick&q={{{s}}}",
-    "fmt": [
-      "url_encode_placeholder",
-      "url_encode_space_to_plus"
-    ]
-  },
-  {
-    "s": "Kagi Assistant - Research",
-    "d": "assistant.kagi.com",
-    "t": "ki_research",
-    "ts": [
-      "research",
-      "kir",
-      "ki-research"
-    ],
-    "u": "https://assistant.kagi.com?profile=ki_research&q={{{s}}}",
-    "fmt": [
-      "url_encode_placeholder",
-      "url_encode_space_to_plus"
-    ]
-  },
-  {
-    "s": "Kagi Assistant - Research (Experimental)",
-    "d": "assistant.kagi.com",
-    "t": "ki_deep_research",
-    "ts": [
-      "deep",
-      "beta",
-      "deep-research"
-    ],
-    "u": "https://assistant.kagi.com?profile=ki_deep_research&q={{{s}}}",
-    "fmt": [
-      "url_encode_placeholder",
-      "url_encode_space_to_plus"
-    ]
-  },
-  {
-    "s": "Kagi Assistant - Orchestrator (Experimental)",
-    "d": "assistant.kagi.com",
-    "t": "ki_orchestrator",
-    "u": "https://assistant.kagi.com?profile=ki_orchestrator&q={{{s}}}",
     "fmt": [
       "url_encode_placeholder",
       "url_encode_space_to_plus"
