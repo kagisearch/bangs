@@ -21487,6 +21487,17 @@
     "sc": "Programming"
   },
   {
+    "s": "Windows API Documentation",
+    "d": "learn.microsoft.com",
+    "t": "winapi",
+    "ts": [
+      "win32"
+    ],
+    "u": "https://learn.microsoft.com/en-us/search/?scope=Desktop&category=Documentation&terms={{{s}}}",
+    "c": "Tech",
+    "sc": "Programming"
+  },
+  {
     "s": "DotWhat",
     "d": "dotwhat.net",
     "t": "dotwhat",
