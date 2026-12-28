@@ -93754,5 +93754,13 @@
     "u": "https://tesaurus.kemendikdasmen.go.id/tematis/lema/{{{s}}}",
     "c": "Research",
     "sc": "Reference (words)"
+  },
+  {
+    "s": "Windows API Documentation",
+    "d": "learn.microsoft.com",
+    "t": "winapi",
+    "u": "https://learn.microsoft.com/en-us/search/?scope=Desktop&category=Documentation&terms={{{s}}}",
+    "c": "Tech",
+    "sc": "Programming"
   }
 ]
