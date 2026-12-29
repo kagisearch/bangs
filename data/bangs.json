@@ -26650,6 +26650,14 @@
     "sc": "Magazine"
   },
   {
+    "s": "calcdream",
+    "d": "calcdream.com",
+    "t": "calcdream",
+    "u": "https://calcdream.com/#q={{{s}}}",
+    "c": "Online Services",
+    "sc": "Tools"
+  },
+  {
     "s": "Factor Number Calculator",
     "d": "www.calculator.net",
     "t": "factor",
@@ -93765,13 +93773,5 @@
     "u": "https://tesaurus.kemendikdasmen.go.id/tematis/lema/{{{s}}}",
     "c": "Research",
     "sc": "Reference (words)"
-  },
-  {
-    "s": "calcdream",
-    "d": "calcdream.com",
-    "t": "calcdream",
-    "u": "https://calcdream.com/#q={{{s}}}",
-    "c": "Online Services",
-    "sc": "Tools"
   }
 ]
