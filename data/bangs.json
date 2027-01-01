@@ -41643,10 +41643,9 @@
   },
   {
     "s": "IRS",
-    "d": "search.irs.gov",
-    "ad": "irs.gov",
+    "d": "www.irs.gov",
     "t": "irs",
-    "u": "https://search.irs.gov/search?q={{{s}}}&proxystylesheet=irs_portals_frontend",
+    "u": "https://www.irs.gov/site-index-search?search={{{s}}}",
     "c": "Research",
     "sc": "Government"
   },
