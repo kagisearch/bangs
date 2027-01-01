@@ -93765,5 +93765,17 @@
     "u": "https://tesaurus.kemendikdasmen.go.id/tematis/lema/{{{s}}}",
     "c": "Research",
     "sc": "Reference (words)"
+  },
+  {
+    "s": "HealthCoverCompare Australia",
+    "d": "healthcovercompare.com.au",
+    "t": "hccau",
+    "u": "https://healthcovercompare.com.au/medicare-rebate-calculator/?q={{{s}}}",
+    "c": "Research",
+    "sc": "Health",
+    "fmt": [
+      "url_encode_placeholder",
+      "url_encode_space_to_plus"
+    ]
   }
 ]
